@@ -1,0 +1,546 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXContainerItemProxy section */
+		B640D66A2FC9ABBF00D61197 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B640D64D2FC9ABBE00D61197 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B640D6542FC9ABBE00D61197;
+			remoteInfo = CommandKana;
+		};
+		B640D6742FC9ABBF00D61197 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = B640D64D2FC9ABBE00D61197 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = B640D6542FC9ABBE00D61197;
+			remoteInfo = CommandKana;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		B640D6552FC9ABBE00D61197 /* CommandKana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CommandKana.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B640D6692FC9ABBF00D61197 /* CommandKanaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CommandKanaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		B640D6732FC9ABBF00D61197 /* CommandKanaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CommandKanaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		B640D6572FC9ABBE00D61197 /* CommandKana */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CommandKana;
+			sourceTree = "<group>";
+		};
+		B640D66C2FC9ABBF00D61197 /* CommandKanaTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CommandKanaTests;
+			sourceTree = "<group>";
+		};
+		B640D6762FC9ABBF00D61197 /* CommandKanaUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = CommandKanaUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B640D6522FC9ABBE00D61197 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D6662FC9ABBF00D61197 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D6702FC9ABBF00D61197 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B640D64C2FC9ABBE00D61197 = {
+			isa = PBXGroup;
+			children = (
+				B640D6572FC9ABBE00D61197 /* CommandKana */,
+				B640D66C2FC9ABBF00D61197 /* CommandKanaTests */,
+				B640D6762FC9ABBF00D61197 /* CommandKanaUITests */,
+				B640D6562FC9ABBE00D61197 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B640D6562FC9ABBE00D61197 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B640D6552FC9ABBE00D61197 /* CommandKana.app */,
+				B640D6692FC9ABBF00D61197 /* CommandKanaTests.xctest */,
+				B640D6732FC9ABBF00D61197 /* CommandKanaUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B640D6542FC9ABBE00D61197 /* CommandKana */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B640D67D2FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKana" */;
+			buildPhases = (
+				B640D6512FC9ABBE00D61197 /* Sources */,
+				B640D6522FC9ABBE00D61197 /* Frameworks */,
+				B640D6532FC9ABBE00D61197 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				B640D6572FC9ABBE00D61197 /* CommandKana */,
+			);
+			name = CommandKana;
+			packageProductDependencies = (
+			);
+			productName = CommandKana;
+			productReference = B640D6552FC9ABBE00D61197 /* CommandKana.app */;
+			productType = "com.apple.product-type.application";
+		};
+		B640D6682FC9ABBF00D61197 /* CommandKanaTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B640D6802FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKanaTests" */;
+			buildPhases = (
+				B640D6652FC9ABBF00D61197 /* Sources */,
+				B640D6662FC9ABBF00D61197 /* Frameworks */,
+				B640D6672FC9ABBF00D61197 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B640D66B2FC9ABBF00D61197 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B640D66C2FC9ABBF00D61197 /* CommandKanaTests */,
+			);
+			name = CommandKanaTests;
+			packageProductDependencies = (
+			);
+			productName = CommandKanaTests;
+			productReference = B640D6692FC9ABBF00D61197 /* CommandKanaTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		B640D6722FC9ABBF00D61197 /* CommandKanaUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B640D6832FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKanaUITests" */;
+			buildPhases = (
+				B640D66F2FC9ABBF00D61197 /* Sources */,
+				B640D6702FC9ABBF00D61197 /* Frameworks */,
+				B640D6712FC9ABBF00D61197 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B640D6752FC9ABBF00D61197 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				B640D6762FC9ABBF00D61197 /* CommandKanaUITests */,
+			);
+			name = CommandKanaUITests;
+			packageProductDependencies = (
+			);
+			productName = CommandKanaUITests;
+			productReference = B640D6732FC9ABBF00D61197 /* CommandKanaUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B640D64D2FC9ABBE00D61197 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					B640D6542FC9ABBE00D61197 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					B640D6682FC9ABBF00D61197 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = B640D6542FC9ABBE00D61197;
+					};
+					B640D6722FC9ABBF00D61197 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = B640D6542FC9ABBE00D61197;
+					};
+				};
+			};
+			buildConfigurationList = B640D6502FC9ABBE00D61197 /* Build configuration list for PBXProject "CommandKana" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B640D64C2FC9ABBE00D61197;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = B640D6562FC9ABBE00D61197 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B640D6542FC9ABBE00D61197 /* CommandKana */,
+				B640D6682FC9ABBF00D61197 /* CommandKanaTests */,
+				B640D6722FC9ABBF00D61197 /* CommandKanaUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B640D6532FC9ABBE00D61197 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D6672FC9ABBF00D61197 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D6712FC9ABBF00D61197 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B640D6512FC9ABBE00D61197 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D6652FC9ABBF00D61197 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B640D66F2FC9ABBF00D61197 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		B640D66B2FC9ABBF00D61197 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B640D6542FC9ABBE00D61197 /* CommandKana */;
+			targetProxy = B640D66A2FC9ABBF00D61197 /* PBXContainerItemProxy */;
+		};
+		B640D6752FC9ABBF00D61197 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = B640D6542FC9ABBE00D61197 /* CommandKana */;
+			targetProxy = B640D6742FC9ABBF00D61197 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		B640D67B2FC9ABBF00D61197 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		B640D67C2FC9ABBF00D61197 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		B640D67E2FC9ABBF00D61197 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKana;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		B640D67F2FC9ABBF00D61197 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_USER_SELECTED_FILES = readonly;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKana;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		B640D6812FC9ABBF00D61197 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKanaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CommandKana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CommandKana";
+			};
+			name = Debug;
+		};
+		B640D6822FC9ABBF00D61197 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKanaTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/CommandKana.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/CommandKana";
+			};
+			name = Release;
+		};
+		B640D6842FC9ABBF00D61197 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKanaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_TARGET_NAME = CommandKana;
+			};
+			name = Debug;
+		};
+		B640D6852FC9ABBF00D61197 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = yfin.CommandKanaUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				TEST_TARGET_NAME = CommandKana;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B640D6502FC9ABBE00D61197 /* Build configuration list for PBXProject "CommandKana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B640D67B2FC9ABBF00D61197 /* Debug */,
+				B640D67C2FC9ABBF00D61197 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B640D67D2FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKana" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B640D67E2FC9ABBF00D61197 /* Debug */,
+				B640D67F2FC9ABBF00D61197 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B640D6802FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKanaTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B640D6812FC9ABBF00D61197 /* Debug */,
+				B640D6822FC9ABBF00D61197 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B640D6832FC9ABBF00D61197 /* Build configuration list for PBXNativeTarget "CommandKanaUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B640D6842FC9ABBF00D61197 /* Debug */,
+				B640D6852FC9ABBF00D61197 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B640D64D2FC9ABBE00D61197 /* Project object */;
+}
