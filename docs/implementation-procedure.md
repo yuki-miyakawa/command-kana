@@ -12,14 +12,14 @@
   - [x] 必要フレームワークを target に追加する
   - [x] Debug 用の Signing & Capabilities を設定する
 - [ ] コア実装を進める
-  - [ ] `CKCommandState` の状態機械を実装する
+  - [x] `CKCommandState` の状態機械を実装する
   - [ ] `CKInputSourceSwitcher` を実装する
   - [ ] `CKEventTapController` を実装する
   - [ ] `AppDelegate` から権限確認、event tap 起動、停止を接続する
   - [ ] Debug ログとレイテンシ計測を追加する
 - [ ] テストを整備する
-  - [ ] `CKCommandState` の単体テストを追加する
-  - [ ] 通常ショートカットを壊さない条件をテストする
+  - [x] `CKCommandState` の単体テストを追加する
+  - [x] 通常ショートカットを壊さない条件をテストする
   - [ ] event tap と入力ソース切替の手動テスト手順を確認する
 - [ ] ビルドと実機確認を行う
   - [ ] Debug ビルドが成功することを確認する
