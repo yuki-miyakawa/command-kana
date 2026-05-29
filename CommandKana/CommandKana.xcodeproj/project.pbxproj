@@ -6,6 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		D00000000000000000000001 /* AppKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000005 /* AppKit.framework */; };
+		D00000000000000000000002 /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000006 /* ApplicationServices.framework */; };
+		D00000000000000000000003 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000007 /* CoreGraphics.framework */; };
+		D00000000000000000000004 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000008 /* Carbon.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		B640D66A2FC9ABBF00D61197 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -27,6 +34,10 @@
 		B640D6552FC9ABBE00D61197 /* CommandKana.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CommandKana.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		B640D6692FC9ABBF00D61197 /* CommandKanaTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CommandKanaTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		B640D6732FC9ABBF00D61197 /* CommandKanaUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = CommandKanaUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D00000000000000000000005 /* AppKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AppKit.framework; path = System/Library/Frameworks/AppKit.framework; sourceTree = SDKROOT; };
+		D00000000000000000000006 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
+		D00000000000000000000007 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
+		D00000000000000000000008 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -52,6 +63,10 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				D00000000000000000000001 /* AppKit.framework in Frameworks */,
+				D00000000000000000000002 /* ApplicationServices.framework in Frameworks */,
+				D00000000000000000000003 /* CoreGraphics.framework in Frameworks */,
+				D00000000000000000000004 /* Carbon.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -78,6 +93,7 @@
 				B640D6572FC9ABBE00D61197 /* CommandKana */,
 				B640D66C2FC9ABBF00D61197 /* CommandKanaTests */,
 				B640D6762FC9ABBF00D61197 /* CommandKanaUITests */,
+				D00000000000000000000009 /* Frameworks */,
 				B640D6562FC9ABBE00D61197 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -90,6 +106,17 @@
 				B640D6732FC9ABBF00D61197 /* CommandKanaUITests.xctest */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		D00000000000000000000009 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				D00000000000000000000005 /* AppKit.framework */,
+				D00000000000000000000006 /* ApplicationServices.framework */,
+				D00000000000000000000007 /* CoreGraphics.framework */,
+				D00000000000000000000008 /* Carbon.framework */,
+			);
+			name = Frameworks;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -391,9 +418,9 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -418,9 +445,9 @@
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
-				ENABLE_APP_SANDBOX = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_APP_SANDBOX = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSUIElement = YES;
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;

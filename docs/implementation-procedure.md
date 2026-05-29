@@ -3,14 +3,14 @@
 ## 進捗チェックリスト
 
 - [ ] 前提環境を確認する
-  - [ ] macOS、Xcode、Xcode Command Line Tools を用意する
+  - [x] macOS、Xcode、Xcode Command Line Tools を用意する
   - [ ] 検証対象の日本語入力環境とキーボードを確認する
   - [ ] 必要に応じて `xcbeautify` などの任意ツールを用意する
 - [ ] Xcode プロジェクトを作成する
-  - [ ] macOS App プロジェクトを Objective-C / AppKit 構成で作成する
-  - [ ] 推奨ディレクトリ構成に整理する
-  - [ ] 必要フレームワークを target に追加する
-  - [ ] Debug 用の Signing & Capabilities を設定する
+  - [x] macOS App プロジェクトを Objective-C / AppKit 構成で作成する
+  - [x] 推奨ディレクトリ構成に整理する
+  - [x] 必要フレームワークを target に追加する
+  - [x] Debug 用の Signing & Capabilities を設定する
 - [ ] コア実装を進める
   - [ ] `CKCommandState` の状態機械を実装する
   - [ ] `CKInputSourceSwitcher` を実装する
