@@ -13,6 +13,9 @@
 @property (nonatomic, copy, readwrite) NSArray<NSString *> *availableInputSourceIDs;
 @property (nonatomic, strong) NSDictionary<NSString *, id> *inputSourcesByID;
 
+- (NSString *)resolvedInputSourceIdForActionName:(NSString *)actionName;
+- (NSArray<NSString *> *)fallbackInputSourceIDsForActionName:(NSString *)actionName;
+
 @end
 
 @implementation CKInputSourceSwitcher
@@ -66,8 +69,10 @@
         return YES;
     }
 
-    BOOL hasEisu = self.inputSourcesByID[self.settings.eisuInputSourceId] != nil;
-    BOOL hasKana = self.inputSourcesByID[self.settings.kanaInputSourceId] != nil;
+    NSString *eisuInputSourceId = [self resolvedInputSourceIdForActionName:CKSettingsActionEisu];
+    NSString *kanaInputSourceId = [self resolvedInputSourceIdForActionName:CKSettingsActionKana];
+    BOOL hasEisu = eisuInputSourceId.length > 0;
+    BOOL hasKana = kanaInputSourceId.length > 0;
 
     if (!hasEisu || !hasKana) {
         [CKLogger error:[NSString stringWithFormat:@"Configured input source missing. eisu=%@ found=%@ kana=%@ found=%@ available=%@",
@@ -135,7 +140,7 @@
 
 - (BOOL)selectInputSourceForActionName:(NSString *)actionName
 {
-    NSString *inputSourceId = [self.settings inputSourceIdForActionName:actionName];
+    NSString *inputSourceId = [self resolvedInputSourceIdForActionName:actionName];
     if (inputSourceId.length == 0) {
         return NO;
     }
@@ -162,6 +167,49 @@
     }
 
     return YES;
+}
+
+- (NSString *)resolvedInputSourceIdForActionName:(NSString *)actionName
+{
+    NSString *configuredInputSourceId = [self.settings inputSourceIdForActionName:actionName];
+    if (configuredInputSourceId.length > 0 &&
+        self.inputSourcesByID[configuredInputSourceId] != nil) {
+        return configuredInputSourceId;
+    }
+
+    NSArray<NSString *> *fallbackInputSourceIDs = [self fallbackInputSourceIDsForActionName:actionName];
+    for (NSString *fallbackInputSourceId in fallbackInputSourceIDs) {
+        if (self.inputSourcesByID[fallbackInputSourceId] != nil) {
+            [CKLogger info:[NSString stringWithFormat:@"input_source_resolved action=%@ configured=%@ resolved=%@",
+                            actionName,
+                            configuredInputSourceId,
+                            fallbackInputSourceId]];
+            return fallbackInputSourceId;
+        }
+    }
+
+    return configuredInputSourceId;
+}
+
+- (NSArray<NSString *> *)fallbackInputSourceIDsForActionName:(NSString *)actionName
+{
+    if ([actionName isEqualToString:CKSettingsActionEisu]) {
+        return @[
+            @"com.apple.keylayout.ABC",
+            @"com.apple.keylayout.US",
+        ];
+    }
+
+    if ([actionName isEqualToString:CKSettingsActionKana]) {
+        return @[
+            @"com.apple.inputmethod.Kotoeri.RomajiTyping.Japanese",
+            @"com.apple.inputmethod.ironwood",
+            @"com.apple.inputmethod.Japanese",
+            @"com.google.inputmethod.Japanese",
+        ];
+    }
+
+    return @[];
 }
 
 - (BOOL)postSyntheticJISKeyForActionName:(NSString *)actionName

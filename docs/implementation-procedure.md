@@ -20,10 +20,10 @@
 - [ ] テストを整備する
   - [x] `CKCommandState` の単体テストを追加する
   - [x] 通常ショートカットを壊さない条件をテストする
-  - [ ] event tap と入力ソース切替の手動テスト手順を確認する
+  - [x] event tap と入力ソース切替の手動テスト手順を確認する
 - [ ] ビルドと実機確認を行う
   - [x] Debug ビルドが成功することを確認する
-  - [ ] Accessibility 権限不足時の挙動を確認する
+  - [x] Accessibility 権限不足時の挙動を確認する
   - [ ] Accessibility 権限付与後に event tap が開始されることを確認する
   - [ ] 左右 `Command` 単押しによる入力切替を確認する
   - [ ] 既存ショートカットが維持されることを確認する
@@ -505,6 +505,26 @@ Accessibility 権限を付与した後、次を順に確認する。
 | 日本語変換中の右 `Command` 単押し | macOS / IME の標準挙動から外れない |
 
 ショートカットが 1 つでも壊れる場合は、入力切替方式ではなく `CKCommandState` または event tap callback のキャンセル条件を先に確認する。
+
+Debug ログは次で確認する。
+
+```sh
+/usr/bin/log show --last 3m --info --style compact --predicate 'subsystem == "dev.local.CommandKana"'
+```
+
+この Mac での 2026-05-29 時点の入力ソース解決結果は次の通り。
+
+```text
+input_source_resolved action=eisu configured=com.apple.keylayout.US resolved=com.apple.keylayout.ABC
+input_source_resolved action=kana configured=com.apple.inputmethod.Kotoeri.RomajiTyping.Japanese resolved=com.apple.inputmethod.ironwood
+```
+
+Accessibility 権限がない状態では、次のログが出ることを確認済み。
+
+```text
+accessibility_trusted=false
+accessibility_permission_required
+```
 
 ## 9. 実行手順
 

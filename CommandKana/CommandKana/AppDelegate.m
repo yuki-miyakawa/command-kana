@@ -101,7 +101,10 @@
     NSDictionary *options = @{
         (__bridge NSString *)kAXTrustedCheckOptionPrompt: @(prompt),
     };
-    return AXIsProcessTrustedWithOptions((__bridge CFDictionaryRef)options);
+    BOOL trusted = AXIsProcessTrustedWithOptions((__bridge CFDictionaryRef)options);
+    [CKLogger info:[NSString stringWithFormat:@"accessibility_trusted=%@",
+                    trusted ? @"true" : @"false"]];
+    return trusted;
 }
 
 - (void)startEventTap

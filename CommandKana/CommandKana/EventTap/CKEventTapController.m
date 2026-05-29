@@ -66,6 +66,8 @@ static CGEventRef CKEventTapCallback(CGEventTapProxy proxy,
                                      mask,
                                      CKEventTapCallback,
                                      (__bridge void *)self);
+    [CKLogger info:[NSString stringWithFormat:@"event_tap_created=%@",
+                    self.eventTap != NULL ? @"true" : @"false"]];
     if (self.eventTap == NULL) {
         [CKLogger error:@"CGEventTapCreate returned NULL"];
         return NO;
@@ -80,6 +82,8 @@ static CGEventRef CKEventTapCallback(CGEventTapProxy proxy,
 
     CFRunLoopAddSource(CFRunLoopGetMain(), self.runLoopSource, kCFRunLoopCommonModes);
     CGEventTapEnable(self.eventTap, true);
+    [CKLogger info:[NSString stringWithFormat:@"event_tap_enabled=%@",
+                    CGEventTapIsEnabled(self.eventTap) ? @"true" : @"false"]];
     self.running = YES;
     [CKLogger info:@"event_tap_started"];
     return YES;
