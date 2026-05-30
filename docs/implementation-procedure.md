@@ -4,28 +4,28 @@
 
 - [ ] 前提環境を確認する
   - [x] macOS、Xcode、Xcode Command Line Tools を用意する
-  - [ ] 検証対象の日本語入力環境とキーボードを確認する
+  - [x] 検証対象の日本語入力環境とキーボードを確認する
   - [ ] 必要に応じて `xcbeautify` などの任意ツールを用意する
-- [ ] Xcode プロジェクトを作成する
+- [x] Xcode プロジェクトを作成する
   - [x] macOS App プロジェクトを Objective-C / AppKit 構成で作成する
   - [x] 推奨ディレクトリ構成に整理する
   - [x] 必要フレームワークを target に追加する
   - [x] Debug 用の Signing & Capabilities を設定する
-- [ ] コア実装を進める
+- [x] コア実装を進める
   - [x] `CKCommandState` の状態機械を実装する
   - [x] `CKInputSourceSwitcher` を実装する
   - [x] `CKEventTapController` を実装する
   - [x] `AppDelegate` から権限確認、event tap 起動、停止を接続する
   - [x] Debug ログとレイテンシ計測を追加する
-- [ ] テストを整備する
+- [x] テストを整備する
   - [x] `CKCommandState` の単体テストを追加する
   - [x] 通常ショートカットを壊さない条件をテストする
   - [x] event tap と入力ソース切替の手動テスト手順を確認する
 - [ ] ビルドと実機確認を行う
   - [x] Debug ビルドが成功することを確認する
   - [x] Accessibility 権限不足時の挙動を確認する
-  - [ ] Accessibility 権限付与後に event tap が開始されることを確認する
-  - [ ] 左右 `Command` 単押しによる入力切替を確認する
+  - [x] Accessibility 権限付与後に event tap が開始されることを確認する
+  - [x] 左右 `Command` 単押しによる入力切替を確認する
   - [ ] 既存ショートカットが維持されることを確認する
 - [ ] MVP の受け入れ条件を満たす
   - [ ] 受け入れ条件をすべて確認する
@@ -268,7 +268,7 @@ MVP では `NSUserDefaults` に設定を保存する。
 {
   "leftCommandAction": "eisu",
   "rightCommandAction": "kana",
-  "switchingBackend": "inputSource",
+  "switchingBackend": "syntheticJISKey",
   "eisuInputSourceId": "com.apple.keylayout.US",
   "kanaInputSourceId": "com.apple.inputmethod.Kotoeri.RomajiTyping.Japanese",
   "cancelOnOtherModifier": true,
