@@ -1,6 +1,7 @@
 #import "CKEventTapController.h"
 
 #import <ApplicationServices/ApplicationServices.h>
+#import <IOKit/hidsystem/IOLLEvent.h>
 #import <mach/mach_time.h>
 
 #import "CKLogger.h"
@@ -133,20 +134,52 @@ static CGEventRef CKEventTapCallback(CGEventTapProxy proxy,
 }
 
 - (CKCommandEventType)commandEventTypeForFlagsChangedKeyCode:(uint16_t)keyCode
+                                                       flags:(CGEventFlags)flags
 {
     if (keyCode == CKCommandStateLeftCommandKeyCode) {
-        return self.commandState.left.isDown
-            ? CKCommandEventTypeCommandUp
-            : CKCommandEventTypeCommandDown;
+        return [self commandEventTypeForCommandKeyState:&_commandState.left
+                                          otherKeyState:&_commandState.right
+                                             deviceMask:NX_DEVICELCMDKEYMASK
+                                        otherDeviceMask:NX_DEVICERCMDKEYMASK
+                                                  flags:flags];
     }
 
     if (keyCode == CKCommandStateRightCommandKeyCode) {
-        return self.commandState.right.isDown
-            ? CKCommandEventTypeCommandUp
-            : CKCommandEventTypeCommandDown;
+        return [self commandEventTypeForCommandKeyState:&_commandState.right
+                                          otherKeyState:&_commandState.left
+                                             deviceMask:NX_DEVICERCMDKEYMASK
+                                        otherDeviceMask:NX_DEVICELCMDKEYMASK
+                                                  flags:flags];
     }
 
     return CKCommandEventTypeOtherModifierDown;
+}
+
+- (CKCommandEventType)commandEventTypeForCommandKeyState:(const CKCommandKeyState *)keyState
+                                           otherKeyState:(const CKCommandKeyState *)otherKeyState
+                                              deviceMask:(CGEventFlags)deviceMask
+                                         otherDeviceMask:(CGEventFlags)otherDeviceMask
+                                                   flags:(CGEventFlags)flags
+{
+    if ((flags & kCGEventFlagMaskCommand) == 0) {
+        return CKCommandEventTypeCommandUp;
+    }
+
+    if ((flags & deviceMask) != 0) {
+        return CKCommandEventTypeCommandDown;
+    }
+
+    if ((flags & otherDeviceMask) != 0) {
+        return CKCommandEventTypeCommandUp;
+    }
+
+    if (!keyState->isDown) {
+        return CKCommandEventTypeCommandDown;
+    }
+
+    return otherKeyState->isDown
+        ? CKCommandEventTypeCommandUp
+        : CKCommandEventTypeCommandDown;
 }
 
 - (void)handleEventType:(CGEventType)type event:(CGEventRef)event
@@ -163,7 +196,8 @@ static CGEventRef CKEventTapCallback(CGEventTapProxy proxy,
 
     switch (type) {
         case kCGEventFlagsChanged:
-            commandEventType = [self commandEventTypeForFlagsChangedKeyCode:keyCode];
+            commandEventType = [self commandEventTypeForFlagsChangedKeyCode:keyCode
+                                                                      flags:CGEventGetFlags(event)];
             if (commandEventType == CKCommandEventTypeOtherModifierDown &&
                 !self.settings.cancelOnOtherModifier) {
                 return;

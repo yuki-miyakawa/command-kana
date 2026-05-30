@@ -38,7 +38,7 @@ static NSString * const CKSettingsBackendSyntheticJISKey = @"syntheticJISKey";
     NSDictionary<NSString *, id> *defaults = @{
         CKSettingsKeyLeftCommandAction: CKSettingsActionEisu,
         CKSettingsKeyRightCommandAction: CKSettingsActionKana,
-        CKSettingsKeySwitchingBackend: CKSettingsBackendInputSource,
+        CKSettingsKeySwitchingBackend: CKSettingsBackendSyntheticJISKey,
         CKSettingsKeyEisuInputSourceId: @"com.apple.keylayout.US",
         CKSettingsKeyKanaInputSourceId: @"com.apple.inputmethod.Kotoeri.RomajiTyping.Japanese",
         CKSettingsKeyCancelOnOtherModifier: @YES,

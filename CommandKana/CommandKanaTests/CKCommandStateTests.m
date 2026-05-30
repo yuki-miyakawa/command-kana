@@ -1,6 +1,17 @@
 #import <XCTest/XCTest.h>
 
+#import <ApplicationServices/ApplicationServices.h>
+#import <IOKit/hidsystem/IOLLEvent.h>
+
 #import "CKCommandState.h"
+#import "CKEventTapController.h"
+
+@interface CKEventTapController (Testing)
+
+- (CKCommandEventType)commandEventTypeForFlagsChangedKeyCode:(uint16_t)keyCode
+                                                       flags:(CGEventFlags)flags;
+
+@end
 
 @interface CKCommandStateTests : XCTestCase
 
@@ -10,6 +21,16 @@
 
 static const uint16_t CKTestCKeyCode = 8;
 static const uint16_t CKTestShiftKeyCode = 56;
+
+static CKEventTapController *CKTestEventTapController(void)
+{
+    [CKSettings registerDefaults];
+    NSUserDefaults *userDefaults = [[NSUserDefaults alloc] initWithSuiteName:[[NSUUID UUID] UUIDString]];
+    CKSettings *settings = [[CKSettings alloc] initWithUserDefaults:userDefaults];
+    CKInputSourceSwitcher *switcher = [[CKInputSourceSwitcher alloc] initWithSettings:settings];
+    return [[CKEventTapController alloc] initWithInputSourceSwitcher:switcher
+                                                            settings:settings];
+}
 
 - (void)testInitClearsState
 {
@@ -224,6 +245,30 @@ static const uint16_t CKTestShiftKeyCode = 56;
                                              CKCommandStateRightCommandKeyCode,
                                              4),
                    CKCommandActionNone);
+}
+
+- (void)testFlagsChangedCommandReleaseWithoutPriorStateReturnsCommandUp
+{
+    CKEventTapController *controller = CKTestEventTapController();
+
+    XCTAssertEqual([controller commandEventTypeForFlagsChangedKeyCode:CKCommandStateLeftCommandKeyCode
+                                                                flags:0],
+                   CKCommandEventTypeCommandUp);
+    XCTAssertEqual([controller commandEventTypeForFlagsChangedKeyCode:CKCommandStateRightCommandKeyCode
+                                                                flags:0],
+                   CKCommandEventTypeCommandUp);
+}
+
+- (void)testFlagsChangedCommandPressUsesDeviceSpecificFlags
+{
+    CKEventTapController *controller = CKTestEventTapController();
+
+    XCTAssertEqual([controller commandEventTypeForFlagsChangedKeyCode:CKCommandStateLeftCommandKeyCode
+                                                                flags:kCGEventFlagMaskCommand | NX_DEVICELCMDKEYMASK],
+                   CKCommandEventTypeCommandDown);
+    XCTAssertEqual([controller commandEventTypeForFlagsChangedKeyCode:CKCommandStateRightCommandKeyCode
+                                                                flags:kCGEventFlagMaskCommand | NX_DEVICERCMDKEYMASK],
+                   CKCommandEventTypeCommandDown);
 }
 
 @end
