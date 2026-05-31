@@ -64,7 +64,7 @@
 - (void)buildStatusMenu
 {
     self.statusItem = [[NSStatusBar systemStatusBar] statusItemWithLength:NSVariableStatusItemLength];
-    self.statusItem.button.title = @"CmdKana";
+    self.statusItem.button.title = @"⌘";
 
     NSMenu *menu = [[NSMenu alloc] initWithTitle:@"Command Kana"];
     self.statusMenuItem = [[NSMenuItem alloc] initWithTitle:@"Command Kana: Starting"
