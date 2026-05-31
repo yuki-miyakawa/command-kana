@@ -28,6 +28,7 @@ extern NSString * const CKSettingsActionKana;
 - (instancetype)initWithUserDefaults:(NSUserDefaults *)userDefaults NS_DESIGNATED_INITIALIZER;
 - (instancetype)init;
 - (NSString *)inputSourceIdForActionName:(NSString *)actionName;
+- (void)setLaunchAtLoginEnabled:(BOOL)enabled;
 
 @end
 

@@ -19,6 +19,7 @@ static NSString * const CKSettingsBackendSyntheticJISKey = @"syntheticJISKey";
 
 @interface CKSettings ()
 
+@property (nonatomic, strong) NSUserDefaults *userDefaults;
 @property (nonatomic, copy, readwrite) NSString *leftCommandAction;
 @property (nonatomic, copy, readwrite) NSString *rightCommandAction;
 @property (nonatomic, readwrite) CKInputSwitchingBackend switchingBackend;
@@ -58,6 +59,7 @@ static NSString * const CKSettingsBackendSyntheticJISKey = @"syntheticJISKey";
 {
     self = [super init];
     if (self) {
+        _userDefaults = userDefaults;
         _leftCommandAction = [[self.class validActionName:[userDefaults stringForKey:CKSettingsKeyLeftCommandAction]] copy];
         _rightCommandAction = [[self.class validActionName:[userDefaults stringForKey:CKSettingsKeyRightCommandAction]] copy];
         _switchingBackend = [self.class backendFromName:[userDefaults stringForKey:CKSettingsKeySwitchingBackend]];
@@ -69,6 +71,12 @@ static NSString * const CKSettingsBackendSyntheticJISKey = @"syntheticJISKey";
         _launchAtLogin = [userDefaults boolForKey:CKSettingsKeyLaunchAtLogin];
     }
     return self;
+}
+
+- (void)setLaunchAtLoginEnabled:(BOOL)enabled
+{
+    self.launchAtLogin = enabled;
+    [self.userDefaults setBool:enabled forKey:CKSettingsKeyLaunchAtLogin];
 }
 
 - (NSString *)inputSourceIdForActionName:(NSString *)actionName

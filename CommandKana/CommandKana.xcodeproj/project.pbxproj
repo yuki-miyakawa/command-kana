@@ -11,6 +11,7 @@
 		D00000000000000000000002 /* ApplicationServices.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000006 /* ApplicationServices.framework */; };
 		D00000000000000000000003 /* CoreGraphics.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000007 /* CoreGraphics.framework */; };
 		D00000000000000000000004 /* Carbon.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D00000000000000000000008 /* Carbon.framework */; };
+		D0000000000000000000000A /* ServiceManagement.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = D0000000000000000000000B /* ServiceManagement.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -38,6 +39,7 @@
 		D00000000000000000000006 /* ApplicationServices.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ApplicationServices.framework; path = System/Library/Frameworks/ApplicationServices.framework; sourceTree = SDKROOT; };
 		D00000000000000000000007 /* CoreGraphics.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreGraphics.framework; path = System/Library/Frameworks/CoreGraphics.framework; sourceTree = SDKROOT; };
 		D00000000000000000000008 /* Carbon.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Carbon.framework; path = System/Library/Frameworks/Carbon.framework; sourceTree = SDKROOT; };
+		D0000000000000000000000B /* ServiceManagement.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = ServiceManagement.framework; path = System/Library/Frameworks/ServiceManagement.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -67,6 +69,7 @@
 				D00000000000000000000002 /* ApplicationServices.framework in Frameworks */,
 				D00000000000000000000003 /* CoreGraphics.framework in Frameworks */,
 				D00000000000000000000004 /* Carbon.framework in Frameworks */,
+				D0000000000000000000000A /* ServiceManagement.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -115,6 +118,7 @@
 				D00000000000000000000006 /* ApplicationServices.framework */,
 				D00000000000000000000007 /* CoreGraphics.framework */,
 				D00000000000000000000008 /* Carbon.framework */,
+				D0000000000000000000000B /* ServiceManagement.framework */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";

@@ -71,6 +71,17 @@ static CKEventTapController *CKTestEventTapController(void)
     XCTAssertFalse(state.simultaneousCommandSession);
 }
 
+- (void)testLaunchAtLoginSettingPersists
+{
+    NSUserDefaults *userDefaults = [[NSUserDefaults alloc] initWithSuiteName:[[NSUUID UUID] UUIDString]];
+    CKSettings *settings = [[CKSettings alloc] initWithUserDefaults:userDefaults];
+
+    [settings setLaunchAtLoginEnabled:YES];
+
+    XCTAssertTrue(settings.launchAtLogin);
+    XCTAssertTrue([userDefaults boolForKey:@"launchAtLogin"]);
+}
+
 - (void)testLeftCommandSinglePressReturnsEisu
 {
     CKCommandState state;
