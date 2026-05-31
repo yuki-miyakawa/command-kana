@@ -43,7 +43,6 @@
 
     if (![self isAccessibilityTrustedWithPrompt:YES]) {
         [self updateStatusTitle:@"Command Kana: Permission Required"];
-        [self showAccessibilityPermissionAlert];
         return;
     }
 
